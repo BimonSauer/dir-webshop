@@ -1,0 +1,23 @@
+Datenschutzerklärung
+
+Verantwortlicher
+Schlüsseltresor Software GmbH
+Karlsplatz 13
+1040 Wien
+Österreich
+
+Email: datenschutz@schluesseltresor.at
+Telefonnummer: +43 676 11223344
+
+Datenverarbeitung:
+Konto- und Anmeldedaten:
+Es werden Zahlungs- und Anmeldedaten der Nutzer gespeichert um die monatlichen Zahlungen und die Anmeldung zu ermöglichen.  Die Anmeldedaten werden für 24 Monaten nach beenden des Abonnement gespeichert um den Zugriff auf die gespeicherten Passwörter und eine wiederaufnahme des Abonnement zu ermöglichern. Nach Ablauf dieser Frist werden jegliche Daten des Nutzers gelöscht, soweit es vom Nutzer nicht anders gefordert wird.
+
+Zahlungsdaten:
+Zahlungsdaten werden für Vertragserfüllung gespeichert. Nicht mehr gültige Zahlungsdaten werden gelöscht. Mit beenden des Abonnement werden alle Zahlungsdaten gelöscht.
+
+Passwörter und Daten der Nutzer:
+Etweilige Passwörter und weitere im Passwortmanager gespeicherte Daten werdne ausschließlich verschlüsselt auf Servern in der EU gespeichert um die im Vertrag festgeschriebenen Services zu erfüllen. Diese Daten können von Schlüsseltresor GmbH nicht eingesehen werden da diese nur mit dem Masterpasswort entschlüsselt werden können. Dieses Passwort ist ausschließlich auf dem Gerät des Nutzers und wird nicht übertragen.
+
+
+
