@@ -1,0 +1,16 @@
+Lizenz
+
+Vertragsgegenstand und Geltungsbereich:
+Die Schlüsseltresor Software GmbH ist Lizenzgeberin für die Software "Schlüsseltresor" und die dazugehörigen Cloud-Synchronisation. Die Lizenzbedingungen werden mit Abschluss des Abonnements beziehungsweise der Installation oder Nutzung der Software wirksam.
+
+Nutzungsrechte:
+Mit Abschluss des Abonnements erwerben Sie ein einfaches, nicht übertragbares und räumlich unbeschränktes Nutzungsrecht für die Software Schlüsseltresor sowie das Recht, Ihre Tresordaten für die Dauer des Abonnements mit der Cloud zu synchronisieren. Die Verwendung der Software ist für den privaten Gebrauch und auf 5 eigene Geräte beschränkt. Die Nutzungsrechte sind auf die Dauer des Abonnements beschränkt.
+
+Vorbehaltene Rechte:
+Alle Marken- und Urheberrechte bleiben bei der Schlüsseltresor Software GmbH. Das Vervielfältigen, Bearbeiten, Dekompilieren und Reverse Engineering unserer Software ist (abgesehen von den gesetzlichen Ausnahmen) verboten. Die Schlüsseltresor Software GmbH behält sich das Recht vor Sicherheitsupdates und Weiterentwicklungen der Software vorzunehmen.
+
+Laufzeit und Kündigung:
+Das Abonnement ist zu jedem Monatsende kündbar. Mit Ende des Abonnements fällt auch die Möglichkeit der Cloud-Synchronisation weg. Damit keine Passwörter verloren gehen, bleibt ein kostenloser Lesezugang weiter bestehen.
+
+Haftungsbeschränkungen:
+Aufgrund der Softwarestruktur können bei Verlust des Masterpassworts die Tresordaten nicht wieder hergestellt werden. Die Schlüsseltresor Software GmbH übernimmt in diesem Fall keine Haftung. Außerdem wird keine Haftung für kurzzeitige, technisch bedingte Unterbrechungen der Serverfunktion und des Synchronisationsfeatures übernommen. Die Haftung für Vorsatz und grobe Fahrlässigkeit sowie für Personenschäden und nach dem Produkthaftungsgesetz bleiben von den Haftungsbeschränkungen unberührt.
