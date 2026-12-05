@@ -11,13 +11,23 @@ Telefonnummer: +43 676 11223344
 
 Datenverarbeitung:
 Konto- und Anmeldedaten:
-Es werden Zahlungs- und Anmeldedaten der Nutzer gespeichert um die monatlichen Zahlungen und die Anmeldung zu ermöglichen.  Die Anmeldedaten werden für 24 Monaten nach beenden des Abonnement gespeichert um den Zugriff auf die gespeicherten Passwörter und eine wiederaufnahme des Abonnement zu ermöglichern. Nach Ablauf dieser Frist werden jegliche Daten des Nutzers gelöscht, soweit es vom Nutzer nicht anders gefordert wird.
+Wir speichern Ihre Anmeldedaten (E-Mail, Passwort) um einen Zugriff auf die gespeicherten Passwörter zu ermöglichen(Art. 6 Abs. 1 lit. b DSGVO).  Nach beenden des Abonnement behalten Sie einen gratis Zugang um auf die gespeicherten Passwörter zuzugreifen (Art. 6 Abs. 1 lit. b DSGVO), wobei nach 24 Monaten Inaktivität sowohl die Anmeldedaten als auch die gespeicherten Passwörter gelöscht werden. Vor der endgültigen Löschung informieren wir Sie rechtzeitig per Email. Die Rechnungs- und Buchhaltungsdaten werden aufgrund gesetzlicher Aufbewahrungspflichten 7 Jahre aufbewahrt (Art. 6 Abs. 1 lit. c DSGVO).
 
 Zahlungsdaten:
-Zahlungsdaten werden für Vertragserfüllung gespeichert. Nicht mehr gültige Zahlungsdaten werden gelöscht. Mit beenden des Abonnement werden alle Zahlungsdaten gelöscht.
+Zahlungsdaten werden für die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) gespeichert. Nicht mehr gültige Zahlungsdaten werden gelöscht. Mit beenden des Abonnement werden alle Zahlungsdaten gelöscht. Die Zahlungsabwicklung läuft über einen externen Zahlungsdienstleister.
 
-Passwörter und Daten der Nutzer:
-Etweilige Passwörter und weitere im Passwortmanager gespeicherte Daten werdne ausschließlich verschlüsselt auf Servern in der EU gespeichert um die im Vertrag festgeschriebenen Services zu erfüllen. Diese Daten können von Schlüsseltresor GmbH nicht eingesehen werden da diese nur mit dem Masterpasswort entschlüsselt werden können. Dieses Passwort ist ausschließlich auf dem Gerät des Nutzers und wird nicht übertragen.
+Tresordaten:
+Etwaige Passwörter und weitere im Passwortmanager gespeicherte Daten werden ausschließlich verschlüsselt auf Servern externer Dienstleister in der EU gespeichert um die im Vertrag festgeschriebenen Services zu erfüllen (Art. 6 Abs. 1 lit. b DSGVO). Diese Daten können von Schlüsseltresor Software GmbH nicht eingesehen werden da diese nur mit dem Masterpasswort entschlüsselt werden können. Dieses Passwort ist ausschließlich auf Ihrem Gerät und wird nicht übertragen.
+
+Cookies:
+Auf unserer Website werden technisch notwendige Cookies auch ohne Ihre Einwilligung verwendet (Art. 6 Abs. 1 lit. f DSGVO). Nach Ihrer Einwilligung werden auch Cookies für die Statistik und Analyse des Käuferverhaltens gespeichert (Art. 6 Abs. 1 lit. a DSGVO). Cookies werden maximal 6 Monate gespeichert. Die getroffene Einwilligung kann jederzeit über den Link "Cookie-Einstellungen" widerrufen werden.
+
+Webanalyse:
+Es werden pseudonyme Nutzungsdaten wie Seitenaufrufe, Verweildauer und Browsertyp zur Verbesserung der Website nach Ihrer Zustimmung durch einen externen Dienstleister mit Servern innerhalb der EU analysiert (Art. 6 Abs. 1 lit. a DSGVO). Die IP-Adresse wird vor dem Speichern anonymisiert. Diese Daten werden nach 12 Monaten gelöscht. Die getroffene Einwilligung kann jederzeit über den Link "Cookie-Einstellungen" widerrufen werden.
+
+Server-Logfiles:
+Bei jedem Aufruf der Website werden automatisch technische Daten (IP-Adresse, Datum/Uhrzeit) vom Webserver für die Systemsicherheit und Fehleranalyse erfasst (Art. 6 Abs. 1 lit. f DSGVO). Diese Daten werden nach 14 Tagen gelöscht.
 
 
-
+Betroffenenrechte:
+Sie haben das Recht auf Auskunft, Berichtigung, Löschung, Einschränung der Verarbeitung, Datenübertragung, Widerspruch sowie ein Widerruf der Einwilligungen (Art. 13 Abs. 2 DSGVO). Das ist über eine entsprechende E-Mail an datenschutz@schluesseltresor.at möglich. Sie haben außerdem das Recht sich bei der zuständigen Aufsichtsbehörte zu beschweren. In Österreich ist das die Österreichische Datenschutzbehörde erreichbar über dsb.gv.at.

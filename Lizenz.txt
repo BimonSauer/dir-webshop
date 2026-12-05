@@ -1,0 +1,10 @@
+Lizenz
+
+Nutzungsrechte:
+Mit Abschluss des Abonnement erwerben Sie ein einfaches, nicht übertrgagbares Nutzungsrecht für die Software Schlüsseltresor und es ist für die Dauer des Abonnement können alle Tresordaten mit der Cloud synchrnoisiert werden. Die Verwendung der Software ist für den privaten Gebrauch und auf 5 Geräte beschränkt.
+
+Vorbehaltene Rechte:
+Alle Marken- und Urherberrechte bleiben bei der Schlüsseltresor Software GmbH. Das Vervielfältigen, Bearbeiten, Dekompilieren und Reverse Engineering unserer Software ist (abgesehen von den gesetzlichen Ausnahmen) verboten.
+
+Haftungsbeschränkungen:
+Aufgrund der Softwaresturktur können bei Verlust des Masterpasswort die Tresordaten nicht wieder hergestellt werden. Die Schlüsseltresor Software GmbH übernimmt in diesem Fall keine Haftung. Außerdem wird keine Haftung für kurzzeitige, technisch bedingte Unterbrechungen der Serverfunktion und des Synchronisationsfeatures übernommen.
