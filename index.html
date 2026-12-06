@@ -33,10 +33,7 @@
             <div class="hero__content">
                 <p class="eyebrow">Passwortmanager</p>
                 <h1 id="page-title">Schlüsseltresor</h1>
-                <p class="lead">Monatsabo, monatlich kündbar.</p>
-                <div class="button-row">
-                    <a class="button" href="#produkt">Zum Monatsabo</a>
-                </div>
+                <p class="lead">Dein sicherer Passwortmanager für maximale Datensouveränität. Verwende ihn, um deine Passwörter auf bis zu 5 Geräten sicher zu speichern und zu verwalten.</p>
             </div>
             <button class="logo-sound-button" id="logo-sound-button" type="button" aria-label="Klicken, um Klangmarke Tresorschließen abzuspielen">
                 <img class="hero__image brand-logo" src="assets/logo_schluesseltresor.jpeg" alt="Logo von Schlüsseltresor, ein Tresor und zwei gekreuzten Schlüsseln" width="200" height="200">
@@ -47,7 +44,14 @@
             <h2 id="product-heading">Monatsabo</h2>
             <article class="product-card">
                 <h3>Schlüsseltresor</h3>
-                <dl>
+                <ul>
+                    <li>Unbegrenzte Anzahl an Passwörtern und sicheren Notizen</li>
+                    <li>Nutzung auf bis zu 5 eigenen Endgeräten gleichzeitig</li>
+                    <li>Ende-zu-Ende-verschlüsselte Cloud-Synchronisation in der EU</li>
+                    <li>Kostenloser Basis-Lesezugang auf Ihre Daten, falls Sie das Abo beenden</li>
+                </ul>
+                <p class="product-card__price">4,99 € <small>pro Monat</small></p>
+                <dl class="product-details">
                     <div>
                         <dt>Produkt</dt>
                         <dd>Passwortmanager</dd>
@@ -62,21 +66,24 @@
                     </div>
                 </dl>
                 <button class="button" id="select-plan" type="button" aria-controls="checkout" aria-expanded="false">
-                    Abo auswählen
+                    Abo abschließen
                 </button>
             </article>
         </section>
 
         <section class="content-card" id="checkout" aria-labelledby="checkout-heading" hidden>
             <h2 id="checkout-heading" tabindex="-1">Demo-Kauf</h2>
-            <dl>
+            <dl class="checkout-summary">
                 <div>
                     <dt>Produkt</dt>
-                    <dd>Schlüsseltresor – Monatsabo</dd>
+                    <dd>Schlüsseltresor Passwort-Manager (Software-Lizenz inkl. Cloud-Synchronisation für bis zu 5 Geräte)</dd>
                 </div>
                 <div>
                     <dt>Zahlung</dt>
-                    <dd>Nur Simulation, keine Zahlung</dd>
+                    <dd>
+                        <span class="checkout-summary__price">4,99 €</span>
+                        <span class="checkout-summary__period">pro Monat inkl. USt.</span>
+                    </dd>
                 </div>
             </dl>
 
@@ -86,13 +93,13 @@
                     <div>
                         <label for="payment-card">
                             <input id="payment-card" name="payment-method" type="radio" value="card" checked>
-                            Karte (Demo)
+                            Karte
                         </label>
                     </div>
                     <div>
                         <label for="payment-transfer">
                             <input id="payment-transfer" name="payment-method" type="radio" value="transfer">
-                            Überweisung (Demo)
+                            Überweisung
                         </label>
                     </div>
                 </fieldset>
@@ -100,12 +107,12 @@
                 <div>
                     <label for="demo-confirmation">
                         <input id="demo-confirmation" name="demo-confirmation" type="checkbox" required>
-                        Demo-Kauf bestätigen
+                        Ich stimme den Lizenzbedingungen zu und verlange, dass der Zugang zur Software sofort bereitgestellt wird. Mir ist bekannt, dass mein 14-tägiges Rücktrittsrecht dadurch vorzeitig erlischt.
                     </label>
                 </div>
 
                 <div class="button-row">
-                    <button class="button" id="complete-purchase" type="submit">Demo-Kauf abschließen</button>
+                    <button class="button" id="complete-purchase" type="submit">Zahlungspflichtig bestellen</button>
                     <button class="button button--secondary" id="cancel-checkout" type="button">Abbrechen</button>
                 </div>
             </form>
