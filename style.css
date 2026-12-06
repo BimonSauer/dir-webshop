@@ -1,3 +1,11 @@
+@font-face {
+	font-family: "Satoshi";
+	src: url("assets/Satoshi-Regular.woff2") format("woff2");
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+}
+
 :root {
 	color-scheme: light;
 	--color-ink: #09284b;
@@ -330,6 +338,12 @@ h4 {
 	text-wrap: balance;
 }
 
+h1,
+h2 {
+	font-family: "Segoe UI", "Noto Sans", sans-serif;
+	font-synthesis: none;
+}
+
 h1 {
 	max-width: 18ch;
 	margin: 0 0 1rem;
@@ -464,6 +478,17 @@ input[type="reset"]:active {
 .content-card h2,
 .content-card h3 {
 	margin-top: 0;
+}
+
+.product-card,
+.checkout-card {
+	font-family: "Satoshi", sans-serif;
+	font-synthesis: weight;
+}
+
+.checkout-card h2 {
+	font-family: "Satoshi", sans-serif;
+	font-synthesis: weight;
 }
 
 .product-details {
