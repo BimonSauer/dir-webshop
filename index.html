@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Schlüsseltresor | Passwortmanager</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="cookie-consent.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Zum Hauptinhalt</a>
+
+    <header class="site-header">
+        <div class="site-header__inner">
+            <a class="site-brand" href="index.html">Schlüsseltresor</a>
+            <nav class="site-nav" aria-label="Hauptnavigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Shop</a></li>
+                    <li><a href="about.html">Über uns</a></li>
+                    <li><a href="barrierefreiheit.html">Barrierefreiheit</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero__content">
+                <p class="eyebrow">Passwortmanager</p>
+                <h1 id="page-title">Schlüsseltresor</h1>
+                <p class="lead">Monatsabo, monatlich kündbar.</p>
+                <div class="button-row">
+                    <a class="button" href="#produkt">Zum Monatsabo</a>
+                </div>
+            </div>
+            <button class="logo-sound-button" id="logo-sound-button" type="button" aria-label="Klicken, um Klangmarke Tresorschließen abzuspielen">
+                <img class="hero__image brand-logo" src="assets/logo_schluesseltresor.jpeg" alt="Logo von Schlüsseltresor, ein Tresor mit Einsen und Nullen darauf und zwei gekreuzten Schlüsseln davor">
+            </button>
+        </section>
+
+        <section id="produkt" aria-labelledby="product-heading">
+            <h2 id="product-heading">Monatsabo</h2>
+            <article class="product-card">
+                <h3>Schlüsseltresor</h3>
+                <dl>
+                    <div>
+                        <dt>Produkt</dt>
+                        <dd>Passwortmanager</dd>
+                    </div>
+                    <div>
+                        <dt>Abrechnung</dt>
+                        <dd>Monatlich</dd>
+                    </div>
+                    <div>
+                        <dt>Kündigung</dt>
+                        <dd>Monatlich kündbar</dd>
+                    </div>
+                </dl>
+                <button class="button" id="select-plan" type="button" aria-controls="checkout" aria-expanded="false">
+                    Abo auswählen
+                </button>
+            </article>
+        </section>
+
+        <section class="content-card" id="checkout" aria-labelledby="checkout-heading" hidden>
+            <h2 id="checkout-heading" tabindex="-1">Demo-Kauf</h2>
+            <dl>
+                <div>
+                    <dt>Produkt</dt>
+                    <dd>Schlüsseltresor – Monatsabo</dd>
+                </div>
+                <div>
+                    <dt>Zahlung</dt>
+                    <dd>Nur Simulation, keine Zahlung</dd>
+                </div>
+            </dl>
+
+            <form class="form" id="checkout-form">
+                <fieldset>
+                    <legend>Zahlungsart (Simulation)</legend>
+                    <div>
+                        <label for="payment-card">
+                            <input id="payment-card" name="payment-method" type="radio" value="card" checked>
+                            Karte (Demo)
+                        </label>
+                    </div>
+                    <div>
+                        <label for="payment-transfer">
+                            <input id="payment-transfer" name="payment-method" type="radio" value="transfer">
+                            Überweisung (Demo)
+                        </label>
+                    </div>
+                </fieldset>
+
+                <div>
+                    <label for="demo-confirmation">
+                        <input id="demo-confirmation" name="demo-confirmation" type="checkbox" required>
+                        Demo-Kauf bestätigen
+                    </label>
+                </div>
+
+                <div class="button-row">
+                    <button class="button" id="complete-purchase" type="submit">Demo-Kauf abschließen</button>
+                    <button class="button button--secondary" id="cancel-checkout" type="button">Abbrechen</button>
+                </div>
+            </form>
+            <p class="form-message" id="checkout-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-footer__inner">
+            <p>Schlüsseltresor Software GmbH</p>
+            <nav aria-label="Rechtliche Informationen">
+                <ul>
+                    <li><a href="impressum.html">Impressum</a></li>
+                    <li><a href="datenschutz.html">Datenschutz</a></li>
+                    <li><a href="lizenz.html">Lizenz</a></li>
+                    <li><a href="urheberrecht.html">Urheberrecht</a></li>
+                    <li><button class="cookie-settings-button" type="button"
+                            data-cookie-settings>Cookie-Einstellungen</button></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+</body>
+
+</html>
