@@ -85,6 +85,7 @@ input:focus-visible,
 select:focus-visible,
 textarea:focus-visible,
 summary:focus-visible,
+audio:focus-visible,
 [tabindex]:focus-visible {
 	outline: 3px solid var(--color-focus);
 	outline-offset: 3px;

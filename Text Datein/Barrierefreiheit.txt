@@ -1,0 +1,11 @@
+Barrierefreiheitserklärung
+
+Bekenntnis und Stand der Vereinbarkeit
+
+Die Schlüsseltresor Software GmbH hat zum Ziel, den Schlüsseltresor Passwortmanager sowie die Webseite https://bimonsauer.github.io/dir-webshop/ mit allen Unterseiten möglichst barrierefrei und für alle zugänglich anzubieten.
+Die Website ist vollständig mit WCAG 2.2 AA vereinbar. Diese Erklärung wurde am 06.12.2026 erstellt. Die Website wurde zuletzt mit WAVE und Google Lighthouse sowie manueller Überprüfung am 06.12.2026 um 23:00 in form einer Selbstbewertung getestet.
+
+Kontaktmöglichkeiten
+
+Bei Problemen oder Fragen mit Bezug zur Barrierefreiheit können Sie sich bei barrierefreiheit@schluesseltresor.at melden.
+Sollten Sie nach der Meldung eines Problems mit der Barrierefreiheit nach 3 Wochen keine zufriedenstellende Lösung erhalten haben, können Sie sich an das Sozialministeriumservice www.sozialministeriumservice.at wenden.
